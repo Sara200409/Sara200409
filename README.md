@@ -1,17 +1,18 @@
 <div align="center">
 
-# Sara Nabil
+<img src="assets/header.svg" alt="Sara Nabil — Élève ingénieure IA &amp; Data Science" width="100%"/>
 
-**Élève ingénieure IA & Data Science · EMSI Rabat 🇲🇦**
-
-Agents IA · Systèmes LLM/RAG fiables et sécurisés · Machine Learning · MLOps
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sara--nabil--portfolio.vercel.app-9333ea?style=for-the-badge&logo=vercel&logoColor=white)](https://sara-nabil-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-nabilsara202@gmail.com-ec4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nabilsara202@gmail.com)
 
+**Agents IA · Systèmes LLM/RAG fiables et sécurisés · Machine Learning · MLOps**
+
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 
 ## 👋 À propos
 
@@ -39,13 +40,11 @@ Agents IA · Systèmes LLM/RAG fiables et sécurisés · Machine Learning · MLO
 
 ## 🛠️ Compétences
 
-**IA générative & NLP** — LLM · RAG · Agents IA · LangChain · LangGraph · Ollama · Transformers · ChromaDB
-
-**ML & MLOps** — Scikit-learn · XGBoost · CatBoost · TensorFlow · Keras · MLflow · DVC · Docker · Streamlit
-
-**Big Data & données** — Spark · Hadoop · Kafka · Airflow · Pandas · NumPy · Power BI
-
-**Langages & bases de données** — Python · SQL · C# · Java · Neo4j (Cypher) · PostgreSQL · SQL Server · Oracle · MongoDB
+<div align="center">
+<img src="assets/skills-ai.svg" width="100%" alt="LLM, RAG, Agents IA, LangChain, LangGraph, Ollama, Transformers, ChromaDB, Neo4j, NLP"/>
+<img src="assets/skills-ml.svg" width="100%" alt="Python, Scikit-learn, XGBoost, CatBoost, TensorFlow, Keras, MLflow, DVC, Docker, Streamlit"/>
+<img src="assets/skills-data.svg" width="100%" alt="Spark, Hadoop, Kafka, Airflow, Pandas, NumPy, Power BI, SQL Server, PostgreSQL, MongoDB, Oracle, C#, Java"/>
+</div>
 
 ## 🏅 Certifications
 
@@ -56,7 +55,7 @@ Agents IA · Systèmes LLM/RAG fiables et sécurisés · Machine Learning · MLO
 
 Arabe (maternelle) · Français (courant) · Anglais (intermédiaire)
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
